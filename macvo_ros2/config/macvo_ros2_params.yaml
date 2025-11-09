@@ -1,0 +1,11 @@
+macvo:
+  ros__parameters:
+    config_path: "s3e_macvo.yaml"
+    imageL_subscribe: "/Alpha/left_cam/image_rect/compressed"
+    imageR_subscribe: "/Alpha/right_cam/image_rect/compressed"
+    pose_publish: "/Alpha/macvo/pose"
+    map_pc_publish: "/Alpha/macvo/map"
+    imageL_publish: "/Alpha/macvo/debug_image"
+    queue_size: 5
+    slop: 0.05
+    coord_frame: "odom"

@@ -1,6 +1,6 @@
 build/*
 install/*
 log/*
-MACVO_ROS2/Model/*
+macvo_ros2/Model/*
 *.pth
 *.pkl

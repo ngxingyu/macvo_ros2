@@ -93,6 +93,15 @@ def from_image(msg: sensor_msgs.Image) -> np.ndarray:
     data.strides = (msg.step, dtype.itemsize * channel, dtype.itemsize)
     return data
 
+def from_compressed_image(msg: sensor_msgs.CompressedImage) -> np.ndarray:
+    import cv2
+    import numpy as np
+    # Convert the compressed image data to a numpy array
+    np_arr = np.frombuffer(msg.data, np.uint8)
+    # Decode the image using OpenCV
+    image = cv2.imdecode(np_arr, cv2.IMREAD_UNCHANGED)
+    return image
+
 
 def to_image(arr: np.ndarray, frame_id: str, time: Time, encoding: str = "bgra8") -> sensor_msgs.Image:
     if not encoding in _name_to_dtypes:

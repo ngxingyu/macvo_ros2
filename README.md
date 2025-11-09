@@ -17,9 +17,9 @@ source install/local_setup.bash
 To launch the MAC-VO Node, use the following config, substitute `[PATH_TO_CONFIG]` with your own `.yaml` config path.
 
 ```
-ros2 run MACVO_ROS2 MACVO --config [PATH_TO_CONFIG]
+ros2 run macvo_ros2 MACVO.py --ros-args --params-file $(ros2 pkg prefix macvo_ros2)/share/macvo_ros2/config/macvo_ros2_params.yaml
 ```
 
 ## Pretrained Model
 
-Please follow the `README.md` on [https://github.com/MAC-VO/MAC-VO](https://github.com/MAC-VO/MAC-VO) to download the pre-trained model. The default path for the pre-trained model is set to be `MAC-VO-ROS2/Model`.
+Please follow the `README.md` on [https://github.com/MAC-VO/MAC-VO](https://github.com/MAC-VO/MAC-VO) to download the pre-trained model. The default path for the pre-trained model is set to be `macvo_ros2/Model`.
